@@ -1,0 +1,4 @@
+# Evita que Apache entregue secretos o registros por HTTP.
+<FilesMatch "^(\.env|portal\.log)$">
+    Require all denied
+</FilesMatch>
